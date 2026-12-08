@@ -1,5 +1,11 @@
 # @robot-inventor/agent-skills
 
+## 1.8.1
+
+### Patch Changes
+
+- [#110](https://github.com/Robot-Inventor/agent-skills/pull/110) [`af62af3`](https://github.com/Robot-Inventor/agent-skills/commit/af62af319875b5149ff1fe3010163e08778faa76) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - feat: follow sound simpler design suggestions
+
 ## 1.8.0
 
 ### Minor Changes
