@@ -31,6 +31,8 @@ You may ignore clearly unreasonable points, but you must address valid points. I
 
 For each bug or vulnerability, if the sum of its likelihood and impact ratings is 6 or higher, you must address it. If the sum is 5 or lower, defer fixing it and report it to the user.
 
+If it is pointed out that a design change could satisfy the requirements while allowing for a simpler implementation, you should follow that suggestion, provided it is sound.
+
 ### 3. Review loop
 
 After addressing valid feedback from the subagent, repeat steps 1 and 2. Stop when no unaddressed finding has a likelihood+impact sum of 6 or higher. Findings deferred under step 2 do not justify another round. Always launch a new subagent to review your code each time.
