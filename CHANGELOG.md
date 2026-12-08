@@ -1,5 +1,11 @@
 # @robot-inventor/agent-skills
 
+## 1.8.0
+
+### Minor Changes
+
+- [#108](https://github.com/Robot-Inventor/agent-skills/pull/108) [`5306922`](https://github.com/Robot-Inventor/agent-skills/commit/5306922892c5559f7c9107e9be4e3bccf42f633a) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - feat: integrate refactoring into review-loop
+
 ## 1.7.0
 
 ### Minor Changes
