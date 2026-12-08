@@ -6,6 +6,8 @@ Read the global and project-specific `AGENTS.md` files, along with all relevant 
 
 Also check for over-engineering, such as excessive implementation or unnecessary conditional branching, in accordance with simple-engineering skill. You should also consider whether there are simpler designs or alternative approaches to the overall logic of the changed parts, following the principles of simple-engineering. Identify the purpose of the changes from a broad perspective, such as what features are being added, and devise several design proposals to achieve that purpose. Next, compare them with the current code design, and if the proposed design is simpler and more elegant, suggest changing to that design.
 
+If you believe the current design is sufficiently simple and the optimal solution, instead point out areas within the scope of this change that could be refactored, aiming to halve the differences without changing the current external behavior in any way, following the simple-engineering skill.
+
 Flag excessive validation, overly defensive implementation, and unnecessary complexity that does not serve the code's intended purpose. For example, a function that opens product links for a specific website may only need to verify the hostname. Checking the pathname may add complexity without improving security. You might remove validation by defining the function argument as a type such as `https://example.com/product/{string}`, or by accepting only a product ID and constructing the link inside the function. Ask what purpose the code serves and whether the implementation contains only what that purpose requires.
 
 ## Checklist
@@ -15,4 +17,5 @@ Flag excessive validation, overly defensive implementation, and unnecessary comp
 - Identified the purpose of the code changes, considered multiple approaches to achieving that purpose, and compared them with the current implementation.
 - Investigated whether there are any fundamental issues with the current implementation.
 - Looked for opportunities to simplify the code.
+- If the current design appears to be the optimal solution, identified areas that can be refactored to halve the difference.
 - Checked for over-engineering.
