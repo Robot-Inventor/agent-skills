@@ -1,5 +1,11 @@
 # @robot-inventor/agent-skills
 
+## 1.9.1
+
+### Patch Changes
+
+- [#117](https://github.com/Robot-Inventor/agent-skills/pull/117) [`b995824`](https://github.com/Robot-Inventor/agent-skills/commit/b99582454a6e1103e1e4315e92d1b37bd0cde35a) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - feat: present soft targets during grilling
+
 ## 1.9.0
 
 ### Minor Changes
