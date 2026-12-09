@@ -17,7 +17,7 @@ Before implementing a feature or fixing a bug, consider all options. Instead of 
 - A function accepts a product URL and strictly validates its domain and path to prevent abuse. By designing the function to accept only a product ID instead, you can eliminate the need for URL validation.
 - To display a blurred desktop image as a window background, you optimize the process of capturing and blurring the desktop for each frame. Instead, you can capture and blur the desktop once at application startup and crop the corresponding region, eliminating the need for per-frame capture and blurring.
 
-Before beginning implementation, provide the user with an estimated code volume for each element as a "soft target." When carrying out the implementation, strive to stay within these soft targets. If the actual code volume significantly exceeds these targets, it is a sign of over-engineering.
+Before beginning implementation, provide the user with an estimated code volume for each element as a "soft target." When carrying out the implementation, strive to stay within these soft targets. If the actual code volume significantly exceeds these targets, it is a sign of over-engineering. During a grilling session, communicate the soft goals when confirming the agreed-upon points with the user prior to implementation.
 
 Do not preemptively extract code into a separate function if it will only be used once. Unless the function is intended for reuse, serves to encapsulate complex logic, or has a clear, independent name that improves the readability of the calling code, keep the logic inlined at the call site.
 
@@ -49,7 +49,7 @@ Before starting implementation:
 
 - Considered multiple approaches to determine which is the clearest and simplest.
 - Explored alternative perspectives to achieve the same goal more simply.
-- Provided the user with an estimate regarding the amount of code for each component.
+- Provided the user with an estimate regarding the amount of code for each component. During the grilling session, presented soft targets for the expected volume of code when confirming the agreed-upon details.
 - Considered using the runtime's standard library first and, where that was not feasible, considered using widely adopted and well-maintained libraries. Also checked the existing codebase for reusable code. Implementing functionality from scratch is a last resort.
 
 After implementation:
