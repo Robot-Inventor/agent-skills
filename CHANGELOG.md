@@ -1,5 +1,11 @@
 # @robot-inventor/agent-skills
 
+## 1.8.2
+
+### Patch Changes
+
+- [#112](https://github.com/Robot-Inventor/agent-skills/pull/112) [`e71ae6e`](https://github.com/Robot-Inventor/agent-skills/commit/e71ae6e9f454520802c5deff7ea9da4837139a10) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - feat: follow reasonable non-bug suggestions
+
 ## 1.8.1
 
 ### Patch Changes
