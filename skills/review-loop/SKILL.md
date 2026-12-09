@@ -31,7 +31,7 @@ You may ignore clearly unreasonable points, but you must address valid points. I
 
 For each bug or vulnerability, if the sum of its likelihood and impact ratings is 6 or higher, you must address it. If the sum is 5 or lower, defer fixing it and report it to the user.
 
-If it is pointed out that a design change could satisfy the requirements while allowing for a simpler implementation, you should follow that suggestion, provided it is sound.
+Suggestions other than bugs and vulnerabilities (such as suggestions for simpler design or refactoring) must be followed as long as they are reasonable. In particular, if a simpler design is possible, it should be followed, even if it means rewriting the code within the scope of this change, as long as it meets the user's requirements.
 
 ### 3. Review loop
 
