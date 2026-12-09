@@ -1,5 +1,15 @@
 # @robot-inventor/agent-skills
 
+## 1.9.0
+
+### Minor Changes
+
+- [#115](https://github.com/Robot-Inventor/agent-skills/pull/115) [`eecb5f8`](https://github.com/Robot-Inventor/agent-skills/commit/eecb5f818cc9f5aba32bf9fb58428f31813656e8) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - feat: add checklist to review-loop skill
+
+### Patch Changes
+
+- [#114](https://github.com/Robot-Inventor/agent-skills/pull/114) [`e18405c`](https://github.com/Robot-Inventor/agent-skills/commit/e18405cbb124efb43af9454c2a61a938b4929189) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - feat: check change size against estimates
+
 ## 1.8.2
 
 ### Patch Changes
