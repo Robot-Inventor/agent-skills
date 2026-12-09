@@ -40,3 +40,12 @@ After addressing valid feedback from the subagent, repeat steps 1 and 2. Stop wh
 ### 4. Report the results to the user
 
 Once the review loop is complete, report to the user whether you have fixed each issue pointed out in the review and whether you deemed it reasonable. For bugs and vulnerabilities, also include a rating of their occurrence and impact.
+
+## Checklist
+
+- Requested a review from a subagent operating in an isolated context.
+- Addressed all findings with a combined likelihood and impact rating of 6 or higher.
+- Deferred fixes for findings with a combined likelihood and impact rating of 5 or lower, and reported these to the user.
+- If the review agent suggested a simpler design or refactoring, modified the code according to those suggestions (even if it meant rewriting code within the scope of the current changes) if they were appropriate.
+- Repeated the cycle of modifying the code and requesting reviews until no findings with a combined likelihood and impact rating of 6 or higher remained.
+- Reported to the user the findings received during the review loop, the actions taken to address them, and any findings for which fixes were deferred.
