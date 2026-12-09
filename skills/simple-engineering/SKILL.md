@@ -49,7 +49,7 @@ Before starting implementation:
 
 - Considered multiple approaches to determine which is the clearest and simplest.
 - Explored alternative perspectives to achieve the same goal more simply.
-- Communicated soft targets for the amount of code for each component to the user.
+- Provided the user with an estimate regarding the amount of code for each component.
 - Considered using the runtime's standard library first and, where that was not feasible, considered using widely adopted and well-maintained libraries. Also checked the existing codebase for reusable code. Implementing functionality from scratch is a last resort.
 
 After implementation:
@@ -60,3 +60,4 @@ After implementation:
 - Reviewed the code line by line to ensure that no code introduced during trial and error remains if it is no longer needed.
 - Appropriately separated semantically distinct code rather than forcing it together.
 - Wrote code that is easy to modify and adheres to the DRY principle.
+- Ran `git --no-pager diff --stat` to check the number of changed lines and ensure it did not deviate significantly from the pre-established soft target. If there was a significant deviation, attempted to reduce the changes while maintaining the existing behavior.
