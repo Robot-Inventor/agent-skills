@@ -1,4 +1,4 @@
-# Review Instructions
+# Review instructions
 
 Review the code for design issues, bugs, vulnerabilities, and oversights, and report the findings categorized as critical, high, medium, low, or informational. Evaluate and report bugs, oversights, and vulnerabilities by rating both their likelihood of occurrence and the magnitude of their impact when they occur on a scale of 1 to 5. Also, review whether the current implementation faithfully adheres to the user's requirements.
 
@@ -19,3 +19,33 @@ Flag excessive validation, overly defensive implementation, and unnecessary comp
 - Looked for opportunities to simplify the code.
 - If the current design appears to be the optimal solution, identified areas that can be refactored to halve the difference.
 - Checked for over-engineering.
+- Verified whether any parts of the code could be replaced by standard libraries, popular and well-maintained third-party libraries, or existing functions within the project.
+- Ensured that the changes comply with the guidelines outlined in `AGENTS.md` and any other relevant skills.
+
+## Output format
+
+```md
+# Review result
+
+## Purpose of the changes from a broad perspective
+
+## Findings
+
+### Critical
+
+- ... (likelihood: N, impact: N)
+
+### High
+
+### Medium
+
+### Low
+
+### Informational
+
+## Design simplicity and refactoring opportunities
+
+(Note any instances where a simpler design could achieve the same objective, where an implementation is overly complex, or where parts could be replaced by libraries or existing functions.)
+
+## Ponytail review
+```
