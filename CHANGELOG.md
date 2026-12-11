@@ -1,5 +1,11 @@
 # @robot-inventor/agent-skills
 
+## 1.10.0
+
+### Minor Changes
+
+- [#120](https://github.com/Robot-Inventor/agent-skills/pull/120) [`3bef9eb`](https://github.com/Robot-Inventor/agent-skills/commit/3bef9eb844cc7af49ebda75200b6a95810e56924) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - feat: add review output format and extra checks
+
 ## 1.9.1
 
 ### Patch Changes
