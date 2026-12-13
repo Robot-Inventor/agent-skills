@@ -1,5 +1,11 @@
 # @robot-inventor/agent-skills
 
+## 1.11.0
+
+### Minor Changes
+
+- [#122](https://github.com/Robot-Inventor/agent-skills/pull/122) [`26a12e4`](https://github.com/Robot-Inventor/agent-skills/commit/26a12e45bd435d15539e288bea2ff39096537d6a) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - feat: expand ArkType skill for v3 APIs
+
 ## 1.10.0
 
 ### Minor Changes
