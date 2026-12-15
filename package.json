@@ -30,7 +30,7 @@
     "ci:publish": "changeset publish"
   },
   "dependencies": {
-    "@opencode/plugin": "^2.0.15"
+    "@opencode/plugin": "^2.5.1"
   },
   "devDependencies": {
     "@changesets/changelog-github": "^2.0.1",
