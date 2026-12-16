@@ -20,6 +20,8 @@ Flag excessive validation, overly defensive implementation, and unnecessary comp
 - If the current design appears to be the optimal solution, identified areas that can be refactored to halve the difference.
 - Checked for over-engineering.
 - Verified whether any parts of the code could be replaced by standard libraries, popular and well-maintained third-party libraries, or existing functions within the project.
+- Ensured that the features of the programming language, standard libraries, and already-installed project libraries are being fully utilized to minimize the amount of custom code written.
+- Checked for any unnecessary code comments.
 - Ensured that the changes comply with the guidelines outlined in `AGENTS.md` and any other relevant skills.
 
 ## Output format
