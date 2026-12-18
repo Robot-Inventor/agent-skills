@@ -1,12 +1,12 @@
 import { exists, readFile } from "node:fs/promises";
-import { SKILLS } from "./skills";
+import { SKILLS } from "./skills.js";
 import { join } from "node:path";
 
-const main = async () => {
+const main = async (): Promise<void> => {
     let input = "";
     process.stdin.setEncoding("utf8");
     for await (const chunk of process.stdin) {
-        input += chunk;
+        input += String(chunk);
     }
 
     const { cwd } = JSON.parse(input) as { cwd: string };
@@ -14,7 +14,7 @@ const main = async () => {
     const isWebProject = await exists(join(cwd, "package.json"));
     const skills = isWebProject ? SKILLS.web : SKILLS.nonWeb;
 
-    const pluginRoot = process.env.PLUGIN_ROOT;
+    const pluginRoot = process.env["PLUGIN_ROOT"];
     if (!pluginRoot) {
         throw new Error("PLUGIN_ROOT is not set");
     }
