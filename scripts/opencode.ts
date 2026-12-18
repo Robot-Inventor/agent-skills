@@ -1,14 +1,14 @@
 import { exists, readFile } from "node:fs/promises";
 import { Plugin } from "@opencode/plugin";
 import type { PluginModule } from "@opencode-ai/plugin";
-import { SKILLS } from "./skills";
+import { SKILLS } from "./skills.js";
 import { fileURLToPath } from "node:url";
 import { join } from "node:path";
 
-const selectSkills = async (directory: string) =>
+const selectSkills = async (directory: string): Promise<readonly string[]> =>
     (await exists(join(directory, "package.json"))) ? SKILLS.web : SKILLS.nonWeb;
 
-const skillPath = (skill: string) => fileURLToPath(new URL(`../skills/${skill}/SKILL.md`, import.meta.url));
+const skillPath = (skill: string): string => fileURLToPath(new URL(`../skills/${skill}/SKILL.md`, import.meta.url));
 
 const plugin = {
     ...Plugin.define({
@@ -19,7 +19,7 @@ const plugin = {
 
             await ctx.session.hook("context", (event) => {
                 for (const text of instructions) {
-                    event.system.push({ type: "text", text });
+                    event.system.push({ text, type: "text" });
                 }
             });
         }
@@ -28,7 +28,7 @@ const plugin = {
         const skills = await selectSkills(directory);
 
         return {
-            config: async (config) => {
+            config: (config): Promise<void> => {
                 config.instructions ??= [];
 
                 for (const skill of skills) {
@@ -38,6 +38,8 @@ const plugin = {
                         config.instructions.push(path);
                     }
                 }
+
+                return Promise.resolve();
             }
         };
     }

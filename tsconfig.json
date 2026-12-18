@@ -1,6 +1,8 @@
 {
     "extends": "@robot-inventor/tsconfig-base/tsc.json",
     "compilerOptions": {
+        "rootDir": ".",
         "types": ["@types/node", "@types/bun"]
-    }
+    },
+    "include": ["scripts/**/*.ts"]
 }

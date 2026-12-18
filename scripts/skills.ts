@@ -1,6 +1,6 @@
 const SKILLS = {
-    web: ["review-loop", "simple-engineering", "web-master"],
-    nonWeb: ["review-loop", "simple-engineering"]
+    nonWeb: ["review-loop", "simple-engineering"],
+    web: ["review-loop", "simple-engineering", "web-master"]
 } as const;
 
 export { SKILLS };
