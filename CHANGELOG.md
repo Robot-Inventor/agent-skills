@@ -1,5 +1,15 @@
 # @robot-inventor/agent-skills
 
+## 1.13.0
+
+### Minor Changes
+
+- [#151](https://github.com/Robot-Inventor/agent-skills/pull/151) [`1d63220`](https://github.com/Robot-Inventor/agent-skills/commit/1d63220e5cbfaa9437e9f84cf90fe7d5644edec1) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - feat: restore "When to apply" section in the review-loop skill
+
+### Patch Changes
+
+- [#150](https://github.com/Robot-Inventor/agent-skills/pull/150) [`7ce21cd`](https://github.com/Robot-Inventor/agent-skills/commit/7ce21cd35a2b48da8c4f62900ac252454dcbe1e1) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - fix: correct a typo in review-loop skill
+
 ## 1.12.0
 
 ### Minor Changes
