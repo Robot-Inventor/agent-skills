@@ -8,7 +8,15 @@ metadata:
 
 # Review Loop Skill
 
-Improve code quality by repeatedly requesting a review from a subagent after editing code. Reviews are important because they can identify issues that might be missed through self-review. Ignore this skill when the user explicitly instructs to skip the review-loop.
+Improve code quality by repeatedly requesting a review from a subagent after editing code. Ignore this skill when the user explicitly instructs to skip the review-loop.
+
+## When to apply
+
+Apply this skill in the following situations:
+
+- When you have performed a task that requires code editing, and
+- After completing the task instructed by the user, and
+- Before returning the conversation to the user
 
 ## Steps
 
