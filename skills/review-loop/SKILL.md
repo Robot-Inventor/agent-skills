@@ -21,7 +21,7 @@ When requesting a review from subagents, be sure to use the following template i
 ```md
 You are a code review agent. Review the code by reading the instructions in `~/.agents/skills/review-loop/references/review-instructions.md`.
 
-- Scope: {uncomitted changes / filepath etc.}
+- Scope: {uncommitted changes / filepath etc.}
 - User's instructions: {user's feature requests / instructions etc.}
 ```
 
