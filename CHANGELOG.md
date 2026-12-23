@@ -1,5 +1,11 @@
 # @robot-inventor/agent-skills
 
+## 1.12.0
+
+### Minor Changes
+
+- [#147](https://github.com/Robot-Inventor/agent-skills/pull/147) [`ad8ce38`](https://github.com/Robot-Inventor/agent-skills/commit/ad8ce389d37a418cbd1ca415ef18d50304771e08) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - feat: add `deep-refactor` skill
+
 ## 1.11.1
 
 ### Patch Changes
