@@ -1,5 +1,11 @@
 # @robot-inventor/agent-skills
 
+## 1.14.1
+
+### Patch Changes
+
+- [#157](https://github.com/Robot-Inventor/agent-skills/pull/157) [`cb2fd6d`](https://github.com/Robot-Inventor/agent-skills/commit/cb2fd6d1b85cb3357d22a2df6e382f8512c4e4fd) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - feat: expand line-count guidance in deep-refactor
+
 ## 1.14.0
 
 ### Minor Changes
