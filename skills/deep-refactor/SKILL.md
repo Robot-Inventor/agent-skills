@@ -21,6 +21,7 @@ Aim to cut the codebase's line count roughly in half through comprehensive refac
 4. Compare the current implementation with your proposed approaches and determine which is the simplest while meeting the requirements.
 5. Replace the current implementation with the simplest implementation while meeting the requirements.
 6. Continue with detailed refactoring as described in "What to do" below.
+7. Refactor the code with the goal of reducing its line count to less than half.
 
 ## What to do
 
@@ -31,6 +32,7 @@ Aim to cut the codebase's line count roughly in half through comprehensive refac
 - Preserve the code’s external, high-level behavior.
 - Remove redundant comments that merely restate what the code itself already clearly expresses.
 - Simplify the logic by understanding the code's high-level purpose and rethinking the approach while maintaining that purpose.
+- Simplify the code with the goal of reducing the number of lines to less than half, while keeping the high-level behavior unchanged.
 
 ## What not to do
 
