@@ -58,12 +58,26 @@ const foo: T = {
 
 const foo = {
     bar: "bar"
+    // `ReadOnly` is unnecessary here.
 } as const satisfies ReadOnly<T>;
+
+interface Hoge {
+    // Don't add add the `readonly` modifier unless a type error occurs.
+    readonly bar: string;
+}
+
+const myFunc = (arg: Hoge): void => {...};
 
 // Good
 const foo = {
     bar: "bar"
 } as const satisfies T;
+
+interface Hoge {
+    bar: string;
+}
+
+const myFunc = (arg: Hoge): void => {...};
 ```
 
 ### Do not disable linter rules
