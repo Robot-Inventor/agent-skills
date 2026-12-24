@@ -13,6 +13,15 @@ Follow the `simple-engineering` skill to eliminate excessive abstraction, unnece
 
 Aim to cut the codebase's line count roughly in half through comprehensive refactoring and cleanup. Don't settle for minor improvements. Examine the codebase thoroughly and continue refactoring and simplifying it until no further opportunities for simplification remain.
 
+## Steps
+
+1. Read the `simple-engineering` skill.
+2. Utilize subagents to grasp the high-level process flow and objectives of the project.
+3. Following the principles of simple-engineering, devise at least five simple low-level processing flows, including entirely different approaches, that achieve the same high-level processing content and objectives.
+4. Compare the current implementation with your proposed approaches and determine which is the simplest while meeting the requirements.
+5. Replace the current implementation with the simplest implementation while meeting the requirements.
+6. Continue with detailed refactoring as described in "What to do" below.
+
 ## What to do
 
 - Reduce excessive abstractions.
