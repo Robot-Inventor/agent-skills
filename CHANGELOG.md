@@ -1,5 +1,15 @@
 # @robot-inventor/agent-skills
 
+## 1.14.0
+
+### Minor Changes
+
+- [#155](https://github.com/Robot-Inventor/agent-skills/pull/155) [`2cc1060`](https://github.com/Robot-Inventor/agent-skills/commit/2cc1060c8fddb7d9093de2ce3a2c9aedbcce5f0c) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - feat: add steps to the deep-refactor skill
+
+### Patch Changes
+
+- [#154](https://github.com/Robot-Inventor/agent-skills/pull/154) [`4a8c205`](https://github.com/Robot-Inventor/agent-skills/commit/4a8c205c210f1e838f6412884bb50fe4fab00b03) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - fix: expand readonly guidance in web-master skill
+
 ## 1.13.0
 
 ### Minor Changes
