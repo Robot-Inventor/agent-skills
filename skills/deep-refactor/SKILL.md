@@ -16,12 +16,14 @@ Aim to cut the codebase's line count roughly in half through comprehensive refac
 ## Steps
 
 1. Read the `simple-engineering` skill.
-2. Utilize subagents to grasp the high-level process flow and objectives of the project.
+2. Grasp the high-level process flow and objectives of the project.
 3. Following the principles of simple-engineering, devise at least five simple low-level processing flows, including entirely different approaches, that achieve the same high-level processing content and objectives.
 4. Compare the current implementation with your proposed approaches and determine which is the simplest while meeting the requirements.
 5. Replace the current implementation with the simplest implementation while meeting the requirements.
 6. Continue with detailed refactoring as described in "What to do" below.
 7. Refactor the code with the goal of reducing its line count to less than half.
+
+Tip: Depending on the scale of the project, leverage subagents to help grasp the overall process flow.
 
 ## What to do
 
@@ -36,6 +38,7 @@ Aim to cut the codebase's line count roughly in half through comprehensive refac
 
 ## What not to do
 
-- Break existing functionality.
-- Remove safeguards for conditional branches that are reached during normal operation, or for scenarios that have a non-negligible probability of occurring in real-world use.
-- Remove comments that explain the rationale behind "hacky" implementations, or comments that help keep different parts of the codebase or the code and its documentation in sync.
+- Do not break existing functionality.
+- Do not remove safeguards for conditional branches that are reached during normal operation, or for scenarios that have a non-negligible probability of occurring in real-world use.
+- Do not remove comments that explain the rationale behind "hacky" implementations, or comments that help keep different parts of the codebase or the code and its documentation in sync.
+- Do not reduce readability (e.g., by removing blank lines or line breaks).
