@@ -1,5 +1,11 @@
 # @robot-inventor/agent-skills
 
+## 1.15.1
+
+### Patch Changes
+
+- [#164](https://github.com/Robot-Inventor/agent-skills/pull/164) [`a7f004e`](https://github.com/Robot-Inventor/agent-skills/commit/a7f004e49b4d23c2024d0fe435541c6ab44cf684) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - feat: refine review-loop simplification guidance
+
 ## 1.15.0
 
 ### Minor Changes
