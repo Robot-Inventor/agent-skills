@@ -8,7 +8,7 @@ Also check for over-engineering, such as excessive implementation or unnecessary
 
 If you believe the current design is sufficiently simple and the optimal solution, instead point out areas within the scope of this change that could be refactored, aiming to halve the differences without changing the current external behavior in any way, following the simple-engineering skill.
 
-Flag excessive validation, overly defensive implementation, and unnecessary complexity that does not serve the code's intended purpose. For example, a function that opens product links for a specific website may only need to verify the hostname. Checking the pathname may add complexity without improving security. You might remove validation by defining the function argument as a type such as `https://example.com/product/{string}`, or by accepting only a product ID and constructing the link inside the function. Ask what purpose the code serves and whether the implementation contains only what that purpose requires.
+Flag excessive validation, overly defensive implementation, and unnecessary complexity that does not serve the code's intended purpose. For example, a function that opens product links for a specific website may only need to verify the hostname. Checking the pathname may add complexity without improving security. You might remove validation by defining the function argument as a type such as `https://example.com/product/{string}`, or by accepting only a product ID and constructing the link inside the function. Ask what purpose the code serves and whether the implementation contains only what that purpose requires. You should strongly advocate for approaches that simplify the code or allow for a simpler design, whenever such opportunities arise.
 
 ## Checklist
 
@@ -19,6 +19,7 @@ Flag excessive validation, overly defensive implementation, and unnecessary comp
 - Looked for opportunities to simplify the code.
 - If the current design appears to be the optimal solution, identified areas that can be refactored to halve the difference.
 - Checked for over-engineering.
+- Strongly recommended any opportunities to shorten code without compromising readability, simplify the code, or adopt a simpler design.
 - Verified whether any parts of the code could be replaced by standard libraries, popular and well-maintained third-party libraries, or existing functions within the project.
 - Ensured that the features of the programming language, standard libraries, and already-installed project libraries are being fully utilized to minimize the amount of custom code written.
 - Checked for any unnecessary code comments.
